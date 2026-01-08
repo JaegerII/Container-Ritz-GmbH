@@ -1,0 +1,8 @@
+{
+  "name": "DriverHub - Professional Logistics & Compliance",
+  "description": "A comprehensive PWA for truck drivers featuring mandatory training, vehicle checks, incident reporting, and location-based fuel search.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
